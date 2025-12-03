@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Agora: Gastronomia Grega Clássica</title>
+  <meta name="description" content="Gastronomia Grega Clássica — receitas e sabores inspirados na Grécia Antiga: moussaká, kleftiko, dolmades, azeite e mel.">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@300;400;700&family=Sansita:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="pagIn.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="wrap">
+      <a href="#" class="brand">
+        <!-- Se tiver logo, substitua pelo <img src="assets/logo.png"> -->
+        <span class="brand-symbol">🏺</span>
+        <div class="brand-text">
+          <span class="brand-title">Taverna Ágora</span>
+          <span class="brand-sub">Gastronomia Grega Clássica</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#filosofia">Filosofia</a></li>
+          <li><a href="#reservas">Reservas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="menuBtn" class="menu-btn" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO / BANNER -->
+  <main>
+    <section id="inicio" class="hero">
+      <!-- Recomendo: substituir por assets/banner-grega-1920x750.jpg -->
+      <div class="hero-image" role="img" aria-label="Prato tradicional grego sobre madeira"></div>
+      <div class="hero-panel">
+        <h1>Sabores da Grécia Antiga</h1>
+        <p class="lead">Receitas ancestrais, ingredientes locais: azeite, figos, cordeiro e mel — preparados com respeito às tradições.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#cardapio">Explorar Cardápio</a>
+          <a class="btn ghost" href="#filosofia">Nossa Filosofia</a>
+        </div>
+        <div class="hero-meta">
+          <span>Recomendado: Moussaká • Kleftiko • Dolmades</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTAQUES -->
+    <section class="wrap section highlights" id="cardapio">
+      <h2 class="section-title">Pratos Clássicos</h2>
+      <p class="section-sub">Seleção de receitas inspiradas nas técnicas e ingredientes usados desde a antiguidade.</p>
+
+      <div class="grid-3">
+        <article class="dish card">
+          <div class="dish-thumb" style="background-image:url('assets/moussaka.jpg')" aria-hidden="true"></div>
+          <h3>Moussaká</h3>
+          <p class="muted">Berinjela, carne temperada, molho bechamel e especiarias — assado lentamente.</p>
+          <div class="dish-meta">
+            <span class="price">R$ 49,00</span>
+            <button class="btn small">Saiba mais</button>
+          </div>
+        </article>
+
+        <article class="dish card">
+          <div class="dish-thumb" style="background-image:url('assets/kleftiko.jpg')" aria-hidden="true"></div>
+          <h3>Kleftiko</h3>
+          <p class="muted">Cordeiro marinado, cozido em papel com ervas e limão — textura suculenta.</p>
+          <div class="dish-meta">
+            <span class="price">R$ 62,00</span>
+            <button class="btn small">Saiba mais</button>
+          </div>
+        </article>
+
+        <article class="dish card">
+          <div class="dish-thumb" style="background-image:url('assets/dolmades.jpg')" aria-hidden="true"></div>
+          <h3>Dolmades</h3>
+          <p class="muted">Folhas de uva recheadas com arroz aromático e ervas — tradição mediterrânea.</p>
+          <div class="dish-meta">
+            <span class="price">R$ 28,00</span>
+            <button class="btn small">Saiba mais</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FILOSOFIA / INGREDIENTES -->
+    <section class="wrap section about" id="filosofia">
+      <div class="two-col">
+        <div class="card">
+          <h2 class="section-title">Nossa Filosofia</h2>
+          <p>Resgatar o princípio da cozinha grega clássica: simplicidade, qualidade e respeito pela sazonalidade. Utilizamos azeite extravirgem, ervas locais, grãos e mel em preparos que dialogam com a história.</p>
+          <ul class="list">
+            <li>Azeite e azeitonas artesanais</li>
+            <li>Ervas: orégano, tomilho, hortelã</li>
+            <li>Produtos frescos e locais</li>
+          </ul>
+        </div>
+
+        <aside class="card contact-quick">
+          <h3>Reservas & Eventos</h3>
+          <p class="muted">Jantares temáticos e eventos privados com menu inspirado na antiguidade.</p>
+          <p><strong>Telefone:</strong> (00) 00000-0000</p>
+          <p><strong>Endereço:</strong> Rua do Ágora, 45</p>
+          <a class="btn primary full" href="#reservas">Reservar Mesa</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SEÇÃO DE MERCADO / INGREDIENTES -->
+    <section class="wrap section market">
+      <h2 class="section-title">Produtos do Empório</h2>
+      <p class="section-sub">Azeites, meles, queijos e conservas selecionadas — leve um pedaço da Grécia para casa.</p>
+      <div class="grid-4">
+        <div class="product card">
+          <img src="assets/azeite.jpg" alt="Garrafa de azeite" />
+          <h4>Azeite Extravirgem</h4>
+        </div>
+        <div class="product card">
+          <img src="assets/feta.jpg" alt="Queijo feta" />
+          <h4>Queijo Feta</h4>
+        </div>
+        <div class="product card">
+          <img src="assets/mel.jpg" alt="Pote de mel" />
+          <h4>Mel de Favo</h4>
+        </div>
+        <div class="product card">
+          <img src="assets/olivas.jpg" alt="Azeitonas" />
+          <h4>Azeitonas Artesanais</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVAS FORM -->
+    <section class="wrap section" id="reservas">
+      <div class="reservation card">
+        <h2 class="section-title">Faça sua Reserva</h2>
+        <p class="muted">Reserve sua mesa para uma experiência clássica.</p>
+
+        <form id="reserveForm" onsubmit="return false" class="reserve-form">
+          <div class="form-row">
+            <label for="rname">Nome</label>
+            <input id="rname" type="text" required placeholder="Seu nome">
+          </div>
+          <div class="form-row">
+            <label for="rphone">Telefone</label>
+            <input id="rphone" type="tel" required placeholder="(00) 00000-0000">
+          </div>
+          <div class="form-row">
+            <label for="rdate">Data e Hora</label>
+            <input id="rdate" type="datetime-local" required>
+          </div>
+          <div class="form-row">
+            <label for="rpeople">Pessoas</label>
+            <select id="rpeople">
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+            </select>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Solicitar Reserva</button>
+            <button type="reset" class="btn ghost">Limpar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTATO / RODAPÉ -->
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <h4>Taverna Ágora</h4>
+          <p class="muted">Gastronomia Grega Clássica • Rua do Ágora, 45</p>
+        </div>
+        <div class="tiny muted">© <span id="year"></span> Taverna Ágora — Todos os direitos</div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
